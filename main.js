@@ -1,4 +1,4 @@
-const GEMINI_API_KEY = import.meta.env.GEMINI_API_KEY;
+const GEMINI_API_KEY = "AIzaSyBwTULSu4O935Oul5bk5uzGVSqUsS5dW1g";
 
 // Sample news data
 const realNews = [
